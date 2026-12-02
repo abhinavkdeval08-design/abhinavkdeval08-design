@@ -2,7 +2,7 @@
 """Rebuild assets/stats.svg from live GitHub data plus a small static config.
 
 Live (GitHub search API): merged PRs in other people's repos, how many of them
-are in the Layer5 / CNCF ecosystem, and how many repos they span.
+are in the Cloud-Native / CNCF ecosystem, and how many repos they span.
 Static (.github/stats-static.json): GSSoC rank and problem-solving numbers,
 which GitHub cannot tell us.
 
@@ -49,6 +49,8 @@ def short_name(repo):
     _, name = repo.split("/", 1)
     if repo.lower() == "meshery/meshery":
         return "Meshery"
+    if repo.lower() == "blowhorn-ai/blowhorn-site":
+        return "blowhorn"
     if name.lower() in ("tells", "blowhorn-tells"):
         return "tells"
     return name
@@ -70,7 +72,7 @@ def build_cards(cfg, repos):
 
     return [
         (str(sum(counts.values())), "Merged PRs", f"across {len(counts)} repos"),
-        (str(sum(eco.values())), "Layer5 / CNCF", sub),
+        (str(sum(eco.values())), "Cloud-Native / CNCF", sub),
         (cfg["gssoc"]["value"], "GSSoC '26", cfg["gssoc"]["sub"]),
         (cfg["problems"]["value"], "Problems solved", cfg["problems"]["sub"]),
     ]

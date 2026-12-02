@@ -1,6 +1,6 @@
-<div align="center">
+﻿<div align="center">
 
-<img src="assets/header.svg?v=4" alt="Abhinav Deval, backend and real-time systems" width="100%"/>
+<img src="assets/header.svg?v=5" alt="Abhinav Deval, backend and cloud-native systems" width="100%"/>
 
 <br/><br/>
 
@@ -14,7 +14,7 @@
 
 <br/>
 
-<sub><b>CONTRIBUTING TO</b></sub>
+<sub><b>ECOSYSTEMS &amp; CONTRIBUTIONS</b></sub>
 
 <br/><br/>
 
@@ -22,24 +22,20 @@
   <img src="https://raw.githubusercontent.com/cncf/artwork/master/projects/kubernetes/icon/color/kubernetes-icon-color.svg" height="40" alt="Kubernetes" />
 </a>
 &nbsp;&nbsp;&nbsp;
+<a href="https://github.com/volcano-sh/volcano">
+  <img src="https://raw.githubusercontent.com/cncf/artwork/master/projects/volcano/icon/color/volcano-icon-color.svg" height="40" alt="Volcano" />
+</a>
+&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/runtimeconditions">
   <img src="https://github.com/runtimeconditions.png?size=80" height="40" alt="Runtime Conditions" />
 </a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/layer5io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/layer5io/layer5/master/.github/assets/images/layer5/layer5-light-no-trim.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/layer5io/layer5/master/.github/assets/images/layer5/layer5-no-trim.svg">
-    <img src="https://raw.githubusercontent.com/layer5io/layer5/master/.github/assets/images/layer5/layer5-no-trim.svg" alt="Layer5" height="40">
-  </picture>
-</a>
+<a href="https://www.cncf.io/"><img src="https://github.com/cncf.png?size=80" height="40" alt="CNCF" /></a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://github.com/meshery"><img src="https://github.com/meshery.png?size=80" height="40" alt="Meshery" /></a>
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/blowhorn-ai"><img src="https://github.com/blowhorn-ai.png?size=80" height="40" alt="Blowhorn" /></a>
-&nbsp;&nbsp;
-<a href="https://www.cncf.io/"><img src="https://github.com/cncf.png?size=80" height="40" alt="CNCF" /></a>
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/asyncapi"><img src="https://github.com/asyncapi.png?size=80" height="40" alt="AsyncAPI" /></a>
 
 </div>
@@ -50,21 +46,21 @@
 
 ## 👋 About
 
-Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **backend services, real-time systems, and cloud-native infrastructure**, contributing across **Kubernetes (CNCF)**, **Runtime Conditions**, **Meshery**, **Blowhorn**, and **AsyncAPI**. My work focuses on runtime safety, memory bounds, API resilience, and concurrency with exhaustive test coverage.
+Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **backend services, Go CLI/controller tooling, and cloud-native infrastructure**, contributing across **Kubernetes (`kueue`)**, **Volcano**, **Runtime Conditions (CNCF TAG)**, **AsyncAPI**, and previously **Meshery** and **Blowhorn**. My engineering focus is scheduler &amp; concurrency safety, API resilience, security hardening, and high-signal test coverage.
 
-- 🏛️ **Organization Member:** [@meshery](https://github.com/meshery) (CNCF), [@runtimeconditions](https://github.com/runtimeconditions) (CNCF TAG), and [@blowhorn-ai](https://github.com/blowhorn-ai).
-- 📜 **CNCF Whitepaper Co-Author:** Authoring Section 8 (*AI Workload Profiles*) for the Runtime Conditions specification under [cncf/toc#2285](https://github.com/cncf/toc/issues/2285).
-- 🚢 **Production Fixes Shipped:** Core scheduler safety in Kubernetes (`kueue`), CLI runtime panics in official **Meshery v1.0.77**, and auth/security patches in Blowhorn production workers.
+- ⚓ **Kubernetes &amp; Batch Scheduling:** 5 merged PRs in **[kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue)** (including core `Cache.Snapshot` refactoring and release automation), plus active controller work in **[volcano-sh/volcano](https://github.com/volcano-sh/volcano)**.
+- 🏛️ **Organization Member &amp; Spec Co-Author:** Official member of **[@runtimeconditions](https://github.com/runtimeconditions)**; authoring Section 8 (*AI Workload Profiles*) for the CNCF TAG Runtime Conditions specification under **[cncf/toc#2285](https://github.com/cncf/toc/issues/2285)**.
+- 🚢 **Shipped Across Cloud-Native &amp; Production Workers:** Two fixes shipped in **[Meshery v1.0.77](https://github.com/meshery/meshery/releases/tag/v1.0.77)** (10 merged PRs across the Meshery ecosystem), and **20 merged PRs** across Blowhorn's production Cloudflare Workers &amp; CI.
 - 🏆 **Ranked #137 of 47,924** in GSSoC '26 (top 0.3%).
 
-> **🎯 Looking for:** Backend or cloud-native systems internships, and a GSoC 2027 slot with Kubernetes/Meshery or AsyncAPI.  
+> **🎯 Looking for:** Backend / cloud-native systems internships, and **LFX Mentorship / GSoC 2027** with **Kubernetes**, **Volcano**, or **AsyncAPI**.  
 > **🕒 Availability:** IST (UTC+5:30) · online evenings and weekends · async-friendly
 
 <br/>
 
 <div align="center">
 
-<img src="assets/stats.svg?v=3" alt="Key numbers: merged PRs, Layer5 and CNCF contributions, GSSoC rank and problems solved" width="100%"/>
+<img src="assets/stats.svg?v=4" alt="Key numbers: merged PRs, Cloud-Native / CNCF contributions, GSSoC rank and problems solved" width="100%"/>
 
 </div>
 
@@ -81,12 +77,26 @@ Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **ba
 </td>
 <td valign="top">
 
-**Open-Source Contributor · Kubernetes (CNCF)** &nbsp;·&nbsp; *2026 – Present*<br/>
-<sub>kubernetes-sigs/kueue · kubernetes/kubernetes</sub>
+**Open-Source Contributor · Kubernetes (`kubernetes-sigs/kueue`)** &nbsp;·&nbsp; *Nov 2026 – Present*<br/>
+<sub>5 PRs merged · Scheduler Cache · Release Automation · Core Tooling</sub>
 
-- **Topology-Aware Scheduling (TAS):** Hardened `podIndexOffsetFromAnnotation` in Kueue's `topology_ungater.go` to reject negative numbers and prevent 32-bit integer overflow wrap-around ([#19263](https://github.com/kubernetes-sigs/kueue/pull/19263))
-- **Release Automation:** Patched cherry-pick script `hack/cherry_pick_pull.sh` to handle inline release-note fences ([#19209](https://github.com/kubernetes-sigs/kueue/pull/19209)), backported to `release-0.19` ([#19246](https://github.com/kubernetes-sigs/kueue/pull/19246)) and `release-0.20` ([#19245](https://github.com/kubernetes-sigs/kueue/pull/19245))
-- **Kubectl Core Investigation:** Reported silent key-dropping in `kubectl create secret/configmap --from-env-file` when lines exceed 64 KiB due to `bufio.NewScanner` buffer limits
+- **Core Scheduler Cache Refactoring:** Extracted `Cache.Snapshot` snapshot-building stages into cohesive, unit-tested helpers (`snapshotClusterQueues`, `snapshotCohorts`, `snapshotWorkloads`), reducing cognitive complexity without changing scheduling semantics ([#20098](https://github.com/kubernetes-sigs/kueue/pull/20098)), cherry-picked to `release-0.20` ([#20130](https://github.com/kubernetes-sigs/kueue/pull/20130))
+- **Release Automation:** Patched `hack/cherry_pick_pull.sh` to handle inline release-note fences ([#19209](https://github.com/kubernetes-sigs/kueue/pull/19209)), backported to `release-0.19` ([#19246](https://github.com/kubernetes-sigs/kueue/pull/19246)) and `release-0.20` ([#19245](https://github.com/kubernetes-sigs/kueue/pull/19245))
+- **In Review &amp; Active:** Chronological ChatOps release command execution with all CI green ([#20146](https://github.com/kubernetes-sigs/kueue/pull/20146)), plus assigned MultiKueue reconnect dispatch ([#20150](https://github.com/kubernetes-sigs/kueue/issues/20150))
+- **Kubectl Investigation:** Diagnosed silent key-dropping in `kubectl create secret/configmap --from-env-file` on lines exceeding 64 KiB (`bufio.NewScanner` token cap)
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/volcano-sh/volcano"><img src="https://raw.githubusercontent.com/cncf/artwork/master/projects/volcano/icon/color/volcano-icon-color.svg" width="56" alt="Volcano" /></a>
+</td>
+<td valign="top">
+
+**Open-Source Contributor · Volcano (CNCF)** &nbsp;·&nbsp; *Dec 2026 – Present*<br/>
+<sub>HyperNode Topology Discovery · Controllers (Go)</sub>
+
+- **Controller Deadlock Fix (In Review):** Diagnosed and fixed a permanent worker wedge in `labelDiscoverer.work()` where a transient discovery error blocked forever on `completedCh` because `outputCh` was never sent ([#6442](https://github.com/volcano-sh/volcano/pull/6442), fixes [#6441](https://github.com/volcano-sh/volcano/issues/6441))
 
 </td>
 </tr>
@@ -96,12 +106,13 @@ Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **ba
 </td>
 <td valign="top">
 
-**Organization Member & Whitepaper Co-Author · Runtime Conditions (CNCF TAG)** &nbsp;·&nbsp; *2026 – Present*<br/>
-<sub>rc-cli · runtimeconditions/spec · cncf/toc#2285</sub>
+**Organization Member &amp; Whitepaper Co-Author · Runtime Conditions (CNCF TAG)** &nbsp;·&nbsp; *Nov 2026 – Present*<br/>
+<sub>rc-cli · go-rc-profiler · backstage-plugin · cncf/toc#2285</sub>
 
-- **CNCF Specification Co-Author:** Authoring Section 8 (*AI workload example: vector search and model serving*) for the Runtime Conditions Profiles spec under [cncf/toc#2285](https://github.com/cncf/toc/issues/2285)
-- **Profile Boundary Isolation:** Merged single-spec resolution in `rc-cli` ([#24](https://github.com/runtimeconditions/rc-cli/pull/24)) by CNCF Ambassador Colin J Lacy, quoted as architectural precedent in [extensions#66](https://github.com/runtimeconditions/extensions/issues/66)
-- **Subprocess Environment Injection:** Landed `RC_COMMAND_PREFIX` ([#26](https://github.com/runtimeconditions/rc-cli/pull/26) / [#17](https://github.com/runtimeconditions/rc-cli/issues/17)) enabling polyglot language profilers (TypeScript, Java, Python) to adapt CLI diagnostic suggestions to the user's exact invocation
+- **CNCF Specification Co-Author:** Authoring Section 8 (*AI workload example: vector search and model serving*) for the Runtime Conditions Profiles whitepaper under [cncf/toc#2285](https://github.com/cncf/toc/issues/2285)
+- **Backstage Schema Engine:** Built the decoupled TypeScript extension schema parser and YAML generator powering profile auto-generation ([#23](https://github.com/runtimeconditions/backstage-plugin/pull/23))
+- **Profile Boundary Isolation &amp; Profiler API:** Merged single-copy workspace profile resolution in `rc-cli` ([#24](https://github.com/runtimeconditions/rc-cli/pull/24), cited as architectural precedent in [extensions#66](https://github.com/runtimeconditions/extensions/issues/66)) and `InstalledCoreSchema` API in `go-rc-profiler` ([#10](https://github.com/runtimeconditions/go-rc-profiler/pull/10))
+- **Polyglot Add-on Invocation:** Shipped `RC_COMMAND_PREFIX` subprocess env injection in `rc-cli` ([#26](https://github.com/runtimeconditions/rc-cli/pull/26), fixes [#17](https://github.com/runtimeconditions/rc-cli/issues/17))
 
 </td>
 </tr>
@@ -111,15 +122,13 @@ Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **ba
 </td>
 <td valign="top">
 
-**Organization Member & Contributor · Meshery (CNCF / Layer5)** &nbsp;·&nbsp; *2026 – Present*<br/>
-<sub>mesheryctl · Meshery UI · Meshkit · mesheryctl-axi · Sistent</sub>
+**Open-Source Contributor · Meshery Ecosystem (CNCF)** &nbsp;·&nbsp; *Oct – Nov 2026*<br/>
+<sub>10 PRs merged · mesheryctl · Meshery UI · MeshKit · mesheryctl-axi · meshery-remote-provider</sub>
 
-- Two fixes in the official **v1.0.77** release: three `mesheryctl environment view` panics (Go, [#23365](https://github.com/meshery/meshery/pull/23365)) and an endless UI spinner on empty component schemas ([#23357](https://github.com/meshery/meshery/pull/23357))
-- Accepted and registered `relationships.meshery.io/v1beta3` relationships in **Meshkit** microservices framework ([#1166](https://github.com/meshery/meshkit/pull/1166))
-- Merged the `system status` `provider: null` fix in `mesheryctl-axi` ([#86](https://github.com/meshery-extensions/mesheryctl-axi/pull/86)): config, then token file, then server probe with a 3s timeout, then `Unknown`, covered by tests
-- Authored the human-contributor onboarding guide for the pre-landing **No-Mistakes Quality Gate** ([#24081](https://github.com/meshery/meshery/pull/24081))
-- Merged UI schema hardening follow-up: shallow-copy and array property guards ([#23363](https://github.com/meshery/meshery/pull/23363))
-- In review: two Sistent components ([#1659](https://github.com/layer5io/sistent/pull/1659), [#1660](https://github.com/layer5io/sistent/pull/1660))
+- **Shipped in Official `v1.0.77`:** Fixed three `mesheryctl environment view` runtime panics with table-driven Go unit tests ([#23365](https://github.com/meshery/meshery/pull/23365)) and an endless UI spinner on empty component schemas ([#23357](https://github.com/meshery/meshery/pull/23357))
+- **MeshKit Schema Registry:** Added `relationships.meshery.io/v1beta3` decoding with lossless conversion failing loudly on dropped fields ([#1166](https://github.com/meshery/meshkit/pull/1166))
+- **AXI CLI Wrapper &amp; Remote Provider:** Fixed `mesheryctl-axi system status` printing `provider: null` via a fail-soft probe chain with timeout tests ([#86](https://github.com/meshery-extensions/mesheryctl-axi/pull/86)), and preserved Meshery login source on auth failure ([remote-provider #107](https://github.com/tata-consulting/meshery-remote-provider/pull/107))
+- **CLI Testing, UI Guards &amp; CI Docs:** Hardened UI schema shallow-copying ([#23363](https://github.com/meshery/meshery/pull/23363)), migrated live `WriteTokenFile` tests ([#24097](https://github.com/meshery/meshery/pull/24097)), fixed Windows checkout filename bug ([#24058](https://github.com/meshery/meshery/pull/24058)), and documented the No-Mistakes gate ([#24081](https://github.com/meshery/meshery/pull/24081))
 
 </td>
 </tr>
@@ -129,12 +138,12 @@ Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **ba
 </td>
 <td valign="top">
 
-**Organization Member & Contributor · Blowhorn** &nbsp;·&nbsp; *2026 – Present*<br/>
-<sub>#4 human contributor · 28 commits · 14 PRs merged · Cloudflare Worker security and CI</sub>
+**Open-Source Contributor · Blowhorn** &nbsp;·&nbsp; *Nov 2026*<br/>
+<sub>20 PRs merged across blowhorn-site &amp; tells · Cloudflare Workers Security, Web &amp; CI</sub>
 
-- Closed a CSV formula-injection hole in the signups export ([#496](https://github.com/blowhorn-ai/blowhorn-site/pull/496)) and made unsubscribe links safe from mail scanners ([#447](https://github.com/blowhorn-ai/blowhorn-site/pull/447))
-- Fixed Cloudflare Access key rotation rejecting valid tokens with 403 ([#513](https://github.com/blowhorn-ai/blowhorn-site/pull/513))
-- Cleaned up CI, labeler, templates and legacy references across `blowhorn-site` and `tells`
+- **Production Worker Security:** Closed CSV formula injection per OWASP CWE-1236 in signups export ([#496](https://github.com/blowhorn-ai/blowhorn-site/pull/496)), prevented mail-scanner accidental unsubscribes via `GET`/`POST` separation ([#447](https://github.com/blowhorn-ai/blowhorn-site/pull/447)), and fixed Cloudflare Access key-rotation 403s on unknown `kid` ([#513](https://github.com/blowhorn-ai/blowhorn-site/pull/513))
+- **Product &amp; Fleet Diagnostics:** Surfaced interactive Risk Profile on homepage ([#702](https://github.com/blowhorn-ai/blowhorn-site/pull/702)), normalized fleet table byte sorting ([#507](https://github.com/blowhorn-ai/blowhorn-site/pull/507)), and added site-wide Open Graph/Twitter SEO metadata ([#739](https://github.com/blowhorn-ai/blowhorn-site/pull/739))
+- **CI &amp; Repo Automation:** Upgraded labeler v5, fixed unprivileged VM `tar`/`make` CI failures, and standardized templates across `blowhorn-site` and `tells` ([#330](https://github.com/blowhorn-ai/blowhorn-site/pull/330) · [#332](https://github.com/blowhorn-ai/blowhorn-site/pull/332) · [tells #28](https://github.com/blowhorn-ai/tells/pull/28))
 
 </td>
 </tr>
@@ -147,7 +156,7 @@ Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **ba
 **Open-Source Contributor · AsyncAPI** &nbsp;·&nbsp; *2026*<br/>
 <sub>asyncapi/cli</sub>
 
-- **CLI Diagnostic Transparency:** Fixed `asyncapi diff` silently emitting an empty `ValidationError:` on unparsable documents by correcting the error classification to `parser-error`, eliminating double-wrapping in the top-level handler, and ensuring fallback diagnostics ([#2313](https://github.com/asyncapi/cli/pull/2313) fixes [#2222](https://github.com/asyncapi/cli/issues/2222))
+- **CLI Diagnostic Transparency (In Review):** Fixed `asyncapi diff` silently printing an empty `ValidationError:` on unparsable files by routing `parser-error` payloads and eliminating double-wrapping ([#2313](https://github.com/asyncapi/cli/pull/2313), fixes [#2222](https://github.com/asyncapi/cli/issues/2222))
 
 </td>
 </tr>
@@ -157,28 +166,26 @@ Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **ba
 
 ---
 
-## ⭐ Selected work
+## ⭐ Selected engineering impact
 
-| Focus | Engineering Impact & Proof |
+| Focus | Engineering Impact &amp; Proof |
 | :--- | :--- |
-| **K8s Topology Scheduling** | Prevented negative ranks and 32-bit integer overflow in Kueue's `topology_ungater` by bounds-checking `podIndexOffset` annotations. Merged with unit tests in [kueue #19263](https://github.com/kubernetes-sigs/kueue/pull/19263). |
-| **Runtime Profile Isolation** | Bound profile search to user workspaces to isolate CLI from host filesystem leakage. Merged with unit tests in [rc-cli #24](https://github.com/runtimeconditions/rc-cli/pull/24). |
-| **CSV Formula Injection** | Neutralized `=`, `+`, `-`, `@`, tab, and CR triggers (including after leading whitespace) and quoted bare CRs to prevent row splitting per OWASP CWE-1236. Merged with tests in [blowhorn-site #496](https://github.com/blowhorn-ai/blowhorn-site/pull/496). |
-| **Access Key-Rotation Bug** | Refetched Cloudflare signing certs once on an unknown `kid` instead of failing valid tokens with 403 until the 10-minute cache expired, while still failing closed on invalid keys. Merged in [blowhorn-site #513](https://github.com/blowhorn-ai/blowhorn-site/pull/513). |
-| **`mesheryctl` Runtime Panics** | Fixed three panics in `environment view` (nil API response, empty slice, `TotalCount` mismatch) with table-driven Go unit tests. Shipped in **Meshery v1.0.77** via [meshery #23365](https://github.com/meshery/meshery/pull/23365). |
-| **Parser Error Diagnostics** | Eliminated empty `ValidationError:` on malformed specs in `asyncapi diff` by routing parser payloads and preventing error double-wrapping. In review with test fixtures in [cli #2313](https://github.com/asyncapi/cli/pull/2313). |
-| **Provider Resolution** | `system status` printed `provider: null` for Local-provider logins. Added a fail-soft chain (config, token file, `/api/provider` probe with a 3s timeout, `Unknown`) that forwards the auth cookie and is covered by token-file, fallback and timeout tests. Merged in [mesheryctl-axi #86](https://github.com/meshery-extensions/mesheryctl-axi/pull/86). |
-| **Quality Gate Specifications** | Documented human onboarding guide, 9-stage pipeline breakdown, attestation requirements, and branch synchronization for the No-Mistakes CI gate. Merged in [meshery #24081](https://github.com/meshery/meshery/pull/24081). |
-| **Mail-Scanner Unsubscribes** | Split unsubscribe links so `GET` renders a confirmation page and only `POST` mutates state, preventing email security scanners from unsubscribing users. Merged in [blowhorn-site #447](https://github.com/blowhorn-ai/blowhorn-site/pull/447). |
+| **K8s Scheduler Cache** | Refactored `Cache.Snapshot` in Kueue into isolated stage helpers (`snapshotClusterQueues`, `snapshotCohorts`, `snapshotWorkloads`), preserving zero behavior drift across unit &amp; integration suites. Merged in [kueue #20098](https://github.com/kubernetes-sigs/kueue/pull/20098) &amp; [release-0.20 #20130](https://github.com/kubernetes-sigs/kueue/pull/20130). |
+| **Volcano Controller Liveness** | Caught and fixed a permanent worker deadlock in `labelDiscoverer.work()` where transient discovery failures waited forever on `completedCh` without delivery. Tested with retry harness in [volcano #6442](https://github.com/volcano-sh/volcano/pull/6442). |
+| **Runtime Profile Engine &amp; Isolation** | Built decoupled TS schema-to-YAML engine ([backstage-plugin #23](https://github.com/runtimeconditions/backstage-plugin/pull/23)) and bounded workspace profile resolution ([rc-cli #24](https://github.com/runtimeconditions/rc-cli/pull/24)), cited in [extensions #66](https://github.com/runtimeconditions/extensions/issues/66). |
+| **`mesheryctl` Runtime Panics** | Eliminated three Go panics in `environment view` (nil API response, empty slice, `TotalCount` mismatch) with table-driven tests. Shipped in **Meshery v1.0.77** via [meshery #23365](https://github.com/meshery/meshery/pull/23365). |
+| **CSV Formula Injection (CWE-1236)** | Neutralized `=`, `+`, `-`, `@`, tab, and CR triggers (even after leading whitespace) and quoted bare CRs to block row splitting in production exports. Merged with tests in [blowhorn-site #496](https://github.com/blowhorn-ai/blowhorn-site/pull/496). |
+| **Cloudflare Key-Rotation Auth** | Refetched Access signing certs once on an unknown `kid` instead of rejecting valid tokens with 403 until cache expiry, failing closed on invalid keys. Merged in [blowhorn-site #513](https://github.com/blowhorn-ai/blowhorn-site/pull/513). |
+| **Provider Resolution (`mesheryctl-axi`)** | Fixed `system status` printing `provider: null` for Local logins with a fail-soft chain (config → token file → `/api/provider` probe with 3s timeout → `Unknown`). Merged in [mesheryctl-axi #86](https://github.com/meshery-extensions/mesheryctl-axi/pull/86). |
+| **Mail-Scanner Unsubscribes** | Separated `GET` confirmation rendering from mutating `POST` state changes so email security link scanners cannot unsubscribe users. Merged in [blowhorn-site #447](https://github.com/blowhorn-ai/blowhorn-site/pull/447). |
 
 <br/>
 
 **What maintainers said**
 > *"Approved. Merging... quoting PR #24 from @abhinavkdeval08-design: the profile path resolution ensures clean isolation between user workspaces and system tooling..."* — Colin J Lacy (CNCF Ambassador, Cisco) in [extensions #66](https://github.com/runtimeconditions/extensions/issues/66)  
-> *"Approved. This closes the loop on the follow-up cleanly... the properties map copy means assignments land on the copy, not the fetched component object... Nice work following through on both review notes."* — maintainer review on [meshery #23363](https://github.com/meshery/meshery/pull/23363)  
-> *"Thanks for addressing the last round so quickly, the gate opening the pull request itself and the substitute-the-repository note are both in... approved from my side."* — maintainer review on [meshery #24081](https://github.com/meshery/meshery/pull/24081)  
-> *"Thanks for the thorough fix... The v1beta3 case in getEntity decodes into the v1beta3 struct first, then converts losslessly, failing loudly on lost fields instead of dropping them."* — maintainer review on [meshkit #1166](https://github.com/meshery/meshkit/pull/1166)  
 > *"Nice fix — the fallback hierarchy in resolveProvider is easy to follow, failing soft at each step instead of leaking a raw null into status output…"* — maintainer review on [mesheryctl-axi #86](https://github.com/meshery-extensions/mesheryctl-axi/pull/86)  
+> *"Thanks for the thorough fix... The v1beta3 case in getEntity decodes into the v1beta3 struct first, then converts losslessly, failing loudly on lost fields instead of dropping them."* — maintainer review on [meshkit #1166](https://github.com/meshery/meshkit/pull/1166)  
+> *"Approved. This closes the loop on the follow-up cleanly... the properties map copy means assignments land on the copy, not the fetched component object..."* — maintainer review on [meshery #23363](https://github.com/meshery/meshery/pull/23363)  
 > *"Nice, targeted fix for the key-rotation 403s."* — maintainer review on [blowhorn-site #513](https://github.com/blowhorn-ai/blowhorn-site/pull/513)
 
 <br/>
@@ -232,10 +239,10 @@ Unified cloud and local audio streaming, built with a team of three across IIIT 
 **Languages**<br/>
 <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
 
-**Backend & Cloud**<br/>
+**Backend &amp; Cloud-Native**<br/>
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" /> <img src="https://img.shields.io/badge/WebSockets-7C3AED?style=for-the-badge" /> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 
-**Frontend & Mobile**<br/>
+**Frontend &amp; Mobile**<br/>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 
 **Tooling**<br/>
@@ -250,28 +257,35 @@ Unified cloud and local audio streaming, built with a team of three across IIIT 
 
 <br/>
 
-### ⚓ Kubernetes / CNCF / Runtime Conditions (6 PRs & Specs)
+### ⚓ Kubernetes &amp; Runtime Conditions (9 merged + Whitepaper)
 
-| Area | Impact | PRs & Artifacts |
+| Area | Impact | PRs &amp; Artifacts |
 | :--- | :--- | :--- |
-| 📜 **Runtime Conditions (CNCF TAG)** | Co-authoring Section 8 (AI Workloads) in CNCF Whitepaper; workspace-isolated profile resolution merged in rc-cli | [cncf/toc#2285](https://github.com/cncf/toc/issues/2285) · [rc-cli #24](https://github.com/runtimeconditions/rc-cli/pull/24) · [rc-cli #26](https://github.com/runtimeconditions/rc-cli/pull/26) |
-| 🚢 **Kueue (Batch Scheduling)** | Prevented negative rank shifts and 32-bit integer overflow in topology ungater | [#19263](https://github.com/kubernetes-sigs/kueue/pull/19263) |
-| ⚙️ **Release Automation** | Fixed inline release-note fence parsing in cherry-pick script; backported to release-0.19 & release-0.20 | [#19209](https://github.com/kubernetes-sigs/kueue/pull/19209) · [#19246](https://github.com/kubernetes-sigs/kueue/pull/19246) · [#19245](https://github.com/kubernetes-sigs/kueue/pull/19245) |
+| 🚢 **Kueue (`Cache.Snapshot`)** | Extracted cache snapshot stage helpers cleanly; cherry-picked to `release-0.20` | [#20098](https://github.com/kubernetes-sigs/kueue/pull/20098) · [#20130](https://github.com/kubernetes-sigs/kueue/pull/20130) |
+| ⚙️ **Kueue (Release Tooling)** | Handled inline release-note fences in `hack/cherry_pick_pull.sh` across `main`, `0.19`, `0.20` | [#19209](https://github.com/kubernetes-sigs/kueue/pull/19209) · [#19246](https://github.com/kubernetes-sigs/kueue/pull/19246) · [#19245](https://github.com/kubernetes-sigs/kueue/pull/19245) |
+| 📜 **Runtime Conditions (CNCF TAG)** | Whitepaper Section 8 co-author (`cncf/toc#2285`), decoupled Backstage schema engine, `rc-cli` workspace isolation &amp; `RC_COMMAND_PREFIX`, profiler API | [cncf/toc#2285](https://github.com/cncf/toc/issues/2285) · [backstage-plugin #23](https://github.com/runtimeconditions/backstage-plugin/pull/23) · [rc-cli #24](https://github.com/runtimeconditions/rc-cli/pull/24) · [rc-cli #26](https://github.com/runtimeconditions/rc-cli/pull/26) · [go-rc-profiler #10](https://github.com/runtimeconditions/go-rc-profiler/pull/10) |
 
-### 🎺 Blowhorn / Layer5 / Meshery (24 merged)
+### 🚢 Meshery Ecosystem (10 merged · Oct–Nov 2026)
 
 | Area | Impact | PRs |
 | :--- | :--- | :--- |
-| 🔐 **Security & reliability** | CSV formula injection closed, unsubscribe made safe from mail scanners, Access key rotation no longer returns 403, fleet tables sort correctly | [#496](https://github.com/blowhorn-ai/blowhorn-site/pull/496) · [#447](https://github.com/blowhorn-ai/blowhorn-site/pull/447) · [#513](https://github.com/blowhorn-ai/blowhorn-site/pull/513) · [#507](https://github.com/blowhorn-ai/blowhorn-site/pull/507) |
-| 🚢 **Meshery (CNCF)** | Three `mesheryctl environment view` panics fixed and an endless UI spinner on empty component schemas (both in v1.0.77); `mesheryctl-axi system status` no longer prints `provider: null`; No-Mistakes CI quality gate onboarding guide merged | [#23365](https://github.com/meshery/meshery/pull/23365) · [#23357](https://github.com/meshery/meshery/pull/23357) · [#23363](https://github.com/meshery/meshery/pull/23363) · [#24081](https://github.com/meshery/meshery/pull/24081) · [meshkit #1166](https://github.com/meshery/meshkit/pull/1166) · [axi #86](https://github.com/meshery-extensions/mesheryctl-axi/pull/86) |
-| ⚙️ **CI & tooling** | Labeler v5 mapped to the real repo layout, CI fixes for unprivileged VMs and non-standard `make` paths, label-commenter cleaned up | [#321](https://github.com/blowhorn-ai/blowhorn-site/pull/321) · [#379](https://github.com/blowhorn-ai/blowhorn-site/pull/379) · [#330](https://github.com/blowhorn-ai/blowhorn-site/pull/330) · [#332](https://github.com/blowhorn-ai/blowhorn-site/pull/332) · [#357](https://github.com/blowhorn-ai/blowhorn-site/pull/357) |
-| 🧹 **Templates & community health** | Legacy Meshery references removed, orphan template deleted, support routed to `support@blowhorn.ai` | [site #250](https://github.com/blowhorn-ai/blowhorn-site/pull/250) · [#299](https://github.com/blowhorn-ai/blowhorn-site/pull/299) · [#315](https://github.com/blowhorn-ai/blowhorn-site/pull/315) · [tells #16](https://github.com/blowhorn-ai/tells/pull/16) · [#17](https://github.com/blowhorn-ai/tells/pull/17) · [#28](https://github.com/blowhorn-ai/tells/pull/28) |
-| 🎨 **UI & docs** | Accessible dark-mode ink, Open Graph and Twitter cards on docs pages, intro added to Meshery docs | [#476](https://github.com/blowhorn-ai/blowhorn-site/pull/476) · [#478](https://github.com/blowhorn-ai/blowhorn-site/pull/478) · [meshery #22662](https://github.com/meshery/meshery/pull/22662) |
+| 🐛 **`v1.0.77` &amp; Go CLI/API** | Three `environment view` panics fixed, `mesheryctl-axi system status` `provider: null` fixed, `WriteTokenFile` test migration, remote-provider login source preservation | [#23365](https://github.com/meshery/meshery/pull/23365) · [axi #86](https://github.com/meshery-extensions/mesheryctl-axi/pull/86) · [#24097](https://github.com/meshery/meshery/pull/24097) · [remote-provider #107](https://github.com/tata-consulting/meshery-remote-provider/pull/107) |
+| 🧩 **Schema &amp; MeshKit** | Registered `v1beta3` relationships in MeshKit, empty component schema spinner fix, UI schema shallow-copy hardening | [meshkit #1166](https://github.com/meshery/meshkit/pull/1166) · [#23357](https://github.com/meshery/meshery/pull/23357) · [#23363](https://github.com/meshery/meshery/pull/23363) |
+| 📖 **Docs &amp; CI** | No-Mistakes gate onboarding guide, Windows checkout filename fix, contributor intro | [#24081](https://github.com/meshery/meshery/pull/24081) · [#24058](https://github.com/meshery/meshery/pull/24058) · [#22662](https://github.com/meshery/meshery/pull/22662) |
 
-### 🔍 In review
+### 🛡️ Blowhorn (20 merged · Nov 2026)
 
-- **Sistent** · [#1659](https://github.com/layer5io/sistent/pull/1659) FormHelperText, [#1660](https://github.com/layer5io/sistent/pull/1660) SubscriptionTable (CNCF).
-- **AsyncAPI CLI** · [#2313](https://github.com/asyncapi/cli/pull/2313): `asyncapi diff` printed an empty `ValidationError` on unparsable files.
+| Area | Impact | PRs |
+| :--- | :--- | :--- |
+| 🔐 **Security &amp; Workers** | CSV formula injection closed, mail-scanner safe unsubscribes, Access key-rotation 403 fix, fleet byte sorting | [#496](https://github.com/blowhorn-ai/blowhorn-site/pull/496) · [#447](https://github.com/blowhorn-ai/blowhorn-site/pull/447) · [#513](https://github.com/blowhorn-ai/blowhorn-site/pull/513) · [#507](https://github.com/blowhorn-ai/blowhorn-site/pull/507) |
+| 🚀 **Product &amp; SEO** | Homepage interactive Risk Profile, site-wide Open Graph &amp; Twitter metadata, accessible dark-mode tokens | [#702](https://github.com/blowhorn-ai/blowhorn-site/pull/702) · [#739](https://github.com/blowhorn-ai/blowhorn-site/pull/739) · [#478](https://github.com/blowhorn-ai/blowhorn-site/pull/478) · [#476](https://github.com/blowhorn-ai/blowhorn-site/pull/476) · [#738](https://github.com/blowhorn-ai/blowhorn-site/pull/738) |
+| ⚙️ **CI &amp; Templates** | Labeler v5, VM `tar`/`make` CI fixes, templates &amp; configs across `blowhorn-site` (17) &amp; `tells` (3) | [#321](https://github.com/blowhorn-ai/blowhorn-site/pull/321) · [#330](https://github.com/blowhorn-ai/blowhorn-site/pull/330) · [#332](https://github.com/blowhorn-ai/blowhorn-site/pull/332) · [#379](https://github.com/blowhorn-ai/blowhorn-site/pull/379) · [#357](https://github.com/blowhorn-ai/blowhorn-site/pull/357) · [tells #28](https://github.com/blowhorn-ai/tells/pull/28) |
+
+### 🔍 Currently in review
+
+- **Kubernetes Kueue** · [#20146](https://github.com/kubernetes-sigs/kueue/pull/20146): execute release ChatOps commands in chronological comment order (all CI checks passing).
+- **Volcano (CNCF)** · [#6442](https://github.com/volcano-sh/volcano/pull/6442): prevent permanent `labelDiscoverer` deadlock on transient discovery errors.
+- **AsyncAPI CLI** · [#2313](https://github.com/asyncapi/cli/pull/2313): surface `asyncapi diff` parser failures cleanly instead of empty `ValidationError:`.
 
 ### 🌾 Backend work through GSSoC '26 (34 merged)
 
@@ -281,8 +295,8 @@ Unified cloud and local audio streaming, built with a team of three across IIIT 
 
 ### 🧪 How I work
 
-- Every fix starts from a linked issue and ships as a **small, focused PR** with tests.
-- Commits are **DCO signed**, and review feedback lands as follow-up commits.
+- Every fix starts from a reproducible root cause and ships as a **small, focused PR** with tests.
+- Commits are **DCO signed**, and review feedback lands cleanly with follow-up test coverage.
 - When a fix has a known limitation, I document it directly in the PR description.
 
 </details>

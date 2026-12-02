@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Abhinav Deval - Backend and real-time systems">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Abhinav Deval - Backend and cloud-native systems">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0a0f1c"/>
@@ -29,9 +29,9 @@
   <rect x="476" y="30" width="48" height="3.5" rx="1.75" fill="url(#accent)"/>
 
   <text class="sans" x="500" y="84" text-anchor="middle" fill="#ffffff" font-size="42" font-weight="700" letter-spacing="-0.5">Abhinav Deval</text>
-  <text class="sans" x="500" y="118" text-anchor="middle" fill="#c9d1d9" font-size="16.5" font-weight="500">Backend &amp; Real-Time Systems  ·  Open-Source Contributor (Meshery, Layer5, AsyncAPI)</text>
+  <text class="sans" x="500" y="118" text-anchor="middle" fill="#c9d1d9" font-size="15.5" font-weight="500">Backend &amp; Cloud-Native Systems  ·  Kubernetes (Kueue), Volcano, Runtime Conditions &amp; AsyncAPI</text>
 
   <rect x="220" y="144" width="560" height="38" rx="8" fill="#161b22" stroke="#30363d"/>
   <circle cx="242" cy="163" r="4.5" fill="#00B39F"/>
-  <text class="mono" x="258" y="168" fill="#00D4FF" font-size="13" font-weight="600">$ latest: shipped Go CLI &amp; UI fixes in Meshery v1.0.77 (CNCF)</text>
+  <text class="mono" x="258" y="168" fill="#00D4FF" font-size="13" font-weight="600">$ latest: Kueue Cache.Snapshot, Volcano &amp; Runtime Conditions</text>
 </svg>

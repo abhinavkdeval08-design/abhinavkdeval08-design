@@ -82,7 +82,7 @@ Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **ba
 
 - **Core Scheduler Cache Refactoring:** Extracted `Cache.Snapshot` snapshot-building stages into cohesive, unit-tested helpers (`snapshotClusterQueues`, `snapshotCohorts`, `snapshotWorkloads`), reducing cognitive complexity without changing scheduling semantics ([#20098](https://github.com/kubernetes-sigs/kueue/pull/20098)), cherry-picked to `release-0.20` ([#20130](https://github.com/kubernetes-sigs/kueue/pull/20130))
 - **Release Automation:** Patched `hack/cherry_pick_pull.sh` to handle inline release-note fences ([#19209](https://github.com/kubernetes-sigs/kueue/pull/19209)), backported to `release-0.19` ([#19246](https://github.com/kubernetes-sigs/kueue/pull/19246)) and `release-0.20` ([#19245](https://github.com/kubernetes-sigs/kueue/pull/19245))
-- **In Review &amp; Active:** Chronological ChatOps release command execution with all CI green ([#20146](https://github.com/kubernetes-sigs/kueue/pull/20146)), plus assigned MultiKueue reconnect dispatch ([#20150](https://github.com/kubernetes-sigs/kueue/issues/20150))
+- **In Review &amp; Active:** MultiKueue reconnect dispatch with `lgtm` &amp; CI green ([#20312](https://github.com/kubernetes-sigs/kueue/pull/20312)), `kueue_refill_stops_total` metric for `FairSharingRefill` Beta ([#21067](https://github.com/kubernetes-sigs/kueue/pull/21067)), chronological ChatOps release commands ([#20146](https://github.com/kubernetes-sigs/kueue/pull/20146)), and upstream `k/k` scheduler metrics tests ([kubernetes#144772](https://github.com/kubernetes/kubernetes/pull/144772))
 - **Kubectl Investigation:** Diagnosed silent key-dropping in `kubectl create secret/configmap --from-env-file` on lines exceeding 64 KiB (`bufio.NewScanner` token cap)
 
 </td>
@@ -110,7 +110,7 @@ Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **ba
 <sub>rc-cli · go-rc-profiler · backstage-plugin · cncf/toc#2285</sub>
 
 - **CNCF Specification Co-Author:** Authoring Section 8 (*AI workload example: vector search and model serving*) for the Runtime Conditions Profiles whitepaper under [cncf/toc#2285](https://github.com/cncf/toc/issues/2285)
-- **Backstage Schema Engine:** Built the decoupled TypeScript extension schema parser and YAML generator powering profile auto-generation ([#23](https://github.com/runtimeconditions/backstage-plugin/pull/23))
+- **Backstage Schema &amp; Profile Engine:** Built the TypeScript extension schema parser, recursive `$ref` &amp; `spec.dependencies` chain resolver, vocabulary composition, profile builder/YAML serializer, and extension catalog loader in `backstage-plugin` ([#23](https://github.com/runtimeconditions/backstage-plugin/pull/23), [#25](https://github.com/runtimeconditions/backstage-plugin/pull/25), [#28](https://github.com/runtimeconditions/backstage-plugin/pull/28), [#29](https://github.com/runtimeconditions/backstage-plugin/pull/29), [#31](https://github.com/runtimeconditions/backstage-plugin/pull/31), [#35](https://github.com/runtimeconditions/backstage-plugin/pull/35), [#36](https://github.com/runtimeconditions/backstage-plugin/pull/36))
 - **Profile Boundary Isolation &amp; Profiler API:** Merged single-copy workspace profile resolution in `rc-cli` ([#24](https://github.com/runtimeconditions/rc-cli/pull/24), cited as architectural precedent in [extensions#66](https://github.com/runtimeconditions/extensions/issues/66)) and `InstalledCoreSchema` API in `go-rc-profiler` ([#10](https://github.com/runtimeconditions/go-rc-profiler/pull/10))
 - **Polyglot Add-on Invocation:** Shipped `RC_COMMAND_PREFIX` subprocess env injection in `rc-cli` ([#26](https://github.com/runtimeconditions/rc-cli/pull/26), fixes [#17](https://github.com/runtimeconditions/rc-cli/issues/17))
 
@@ -257,13 +257,14 @@ Unified cloud and local audio streaming, built with a team of three across IIIT 
 
 <br/>
 
-### ⚓ Kubernetes &amp; Runtime Conditions (9 merged + Whitepaper)
+### ⚓ Kubernetes &amp; Runtime Conditions (15+ merged + Whitepaper)
 
 | Area | Impact | PRs &amp; Artifacts |
 | :--- | :--- | :--- |
 | 🚢 **Kueue (`Cache.Snapshot`)** | Extracted cache snapshot stage helpers cleanly; cherry-picked to `release-0.20` | [#20098](https://github.com/kubernetes-sigs/kueue/pull/20098) · [#20130](https://github.com/kubernetes-sigs/kueue/pull/20130) |
 | ⚙️ **Kueue (Release Tooling)** | Handled inline release-note fences in `hack/cherry_pick_pull.sh` across `main`, `0.19`, `0.20` | [#19209](https://github.com/kubernetes-sigs/kueue/pull/19209) · [#19246](https://github.com/kubernetes-sigs/kueue/pull/19246) · [#19245](https://github.com/kubernetes-sigs/kueue/pull/19245) |
-| 📜 **Runtime Conditions (CNCF TAG)** | Whitepaper Section 8 co-author (`cncf/toc#2285`), decoupled Backstage schema engine, `rc-cli` workspace isolation &amp; `RC_COMMAND_PREFIX`, profiler API | [cncf/toc#2285](https://github.com/cncf/toc/issues/2285) · [backstage-plugin #23](https://github.com/runtimeconditions/backstage-plugin/pull/23) · [rc-cli #24](https://github.com/runtimeconditions/rc-cli/pull/24) · [rc-cli #26](https://github.com/runtimeconditions/rc-cli/pull/26) · [go-rc-profiler #10](https://github.com/runtimeconditions/go-rc-profiler/pull/10) |
+| 📜 **Runtime Conditions (CNCF TAG)** | Whitepaper Section 8 co-author (`cncf/toc#2285`), Backstage schema/profile engine &amp; catalog loader (`#23`–`#36`), `rc-cli` workspace isolation &amp; `RC_COMMAND_PREFIX`, profiler API | [cncf/toc#2285](https://github.com/cncf/toc/issues/2285) · [backstage-plugin #23](https://github.com/runtimeconditions/backstage-plugin/pull/23)–[#36](https://github.com/runtimeconditions/backstage-plugin/pull/36) · [rc-cli #24](https://github.com/runtimeconditions/rc-cli/pull/24) · [rc-cli #26](https://github.com/runtimeconditions/rc-cli/pull/26) · [go-rc-profiler #10](https://github.com/runtimeconditions/go-rc-profiler/pull/10) |
+| 🌐 **CNCF GitDM** | Added contributor affiliation record | [cncf/gitdm#1340](https://github.com/cncf/gitdm/pull/1340) |
 
 ### 🚢 Meshery Ecosystem (10 merged · Oct–Nov 2026)
 
@@ -283,9 +284,26 @@ Unified cloud and local audio streaming, built with a team of three across IIIT 
 
 ### 🔍 Currently in review
 
-- **Kubernetes Kueue** · [#20146](https://github.com/kubernetes-sigs/kueue/pull/20146): execute release ChatOps commands in chronological comment order (all CI checks passing).
-- **Volcano (CNCF)** · [#6442](https://github.com/volcano-sh/volcano/pull/6442): prevent permanent `labelDiscoverer` deadlock on transient discovery errors.
-- **AsyncAPI CLI** · [#2313](https://github.com/asyncapi/cli/pull/2313): surface `asyncapi diff` parser failures cleanly instead of empty `ValidationError:`.
+<!-- RECENT_PRS:START -->
+- **kubernetes-sigs/kueue** · [#20146](https://github.com/kubernetes-sigs/kueue/pull/20146): Execute release ChatOps commands in comment order
+- **kubernetes-sigs/kueue** · [#21067](https://github.com/kubernetes-sigs/kueue/pull/21067): Add refill_stops_total metric for FairSharingRefill
+- **kubernetes-sigs/kueue** · [#20312](https://github.com/kubernetes-sigs/kueue/pull/20312): MultiKueue: requeue pending workloads for reconnected worker clusters
+- **kubernetes/kubernetes** · [#144772](https://github.com/kubernetes/kubernetes/pull/144772): scheduler: add behavioral tests for scheduling attempt and SLI metrics
+- **kubernetes-sigs/kueue** · [#20282](https://github.com/kubernetes-sigs/kueue/pull/20282): KEP-16925: Document assignment recomputation metric for preemption limits
+- **volcano-sh/volcano** · [#6442](https://github.com/volcano-sh/volcano/pull/6442): hypernode: skip completedCh wait on failed label discovery
+- **asyncapi/cli** · [#2313](https://github.com/asyncapi/cli/pull/2313): fix(diff): surface parser failures instead of empty ValidationError (fixes #2222)
+<!-- RECENT_PRS:END -->
+
+### 🚀 Recent upstream merges
+
+<!-- RECENT_MERGED:START -->
+- **runtimeconditions/backstage-plugin** · [#36](https://github.com/runtimeconditions/backstage-plugin/pull/36): feat(loader): add extension catalog loader and admin config
+- **runtimeconditions/backstage-plugin** · [#35](https://github.com/runtimeconditions/backstage-plugin/pull/35): feat(form): add profile builder and YAML serializer
+- **cncf/gitdm** · [#1340](https://github.com/cncf/gitdm/pull/1340): Add affiliation for abhinavkdeval08-design
+- **runtimeconditions/backstage-plugin** · [#31](https://github.com/runtimeconditions/backstage-plugin/pull/31): feat(form): compose schemas and vocabulary across chained extensions
+- **Vibrodo-Music/Vibrodo** · [#9](https://github.com/Vibrodo-Music/Vibrodo/pull/9): docs(readme): improve team section
+- **runtimeconditions/backstage-plugin** · [#29](https://github.com/runtimeconditions/backstage-plugin/pull/29): feat(form): support spec.dependencies parsing and chain resolution
+<!-- RECENT_MERGED:END -->
 
 ### 🌾 Backend work through GSSoC '26 (34 merged)
 

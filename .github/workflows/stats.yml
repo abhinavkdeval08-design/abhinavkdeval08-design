@@ -33,12 +33,12 @@ jobs:
 
       - name: Commit if changed
         run: |
-          if [ -z "$(git status --porcelain assets/stats.svg)" ]; then
+          if [ -z "$(git status --porcelain assets/stats.svg README.md)" ]; then
             echo "No changes"
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/stats.svg
+            git add assets/stats.svg README.md
             git commit -m "chore: update stats card"
             git push
           fi

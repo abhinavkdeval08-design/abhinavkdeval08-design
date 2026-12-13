@@ -20,6 +20,11 @@ from html import escape
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CONFIG = os.path.join(ROOT, ".github", "stats-static.json")
 OUT = os.path.join(ROOT, "assets", "stats.svg")
+README = os.path.join(ROOT, "README.md")
+RECENT_START = "<!-- RECENT_PRS:START -->"
+RECENT_END = "<!-- RECENT_PRS:END -->"
+MERGED_START = "<!-- RECENT_MERGED:START -->"
+MERGED_END = "<!-- RECENT_MERGED:END -->"
 
 
 def merged_repos(user, token):
@@ -56,6 +61,53 @@ def short_name(repo):
     return name
 
 
+def fetch_cp_stats(cfg):
+    """Fetch live LeetCode & Codeforces stats with fallback to stats-static.json."""
+    total_solved = cfg["problems"]["value"]
+    sub = cfg["problems"]["sub"]
+    lc_rating, cf_rating = None, None
+    try:
+        req = urllib.request.Request(
+            "https://codeforces.com/api/user.info?handles=abhinavkdeval29",
+            headers={"User-Agent": "profile-stats"},
+        )
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            cf = json.load(resp)
+        if cf.get("status") == "OK" and cf.get("result"):
+            cf_rating = cf["result"][0].get("rating")
+    except Exception:
+        pass
+    try:
+        payload = json.dumps({
+            "query": """query($u: String!) {
+              matchedUser(username: $u) { submitStatsGlobal { acSubmissionNum { difficulty count } } }
+              userContestRanking(username: $u) { rating }
+            }""",
+            "variables": {"u": "abhinav_deval07"},
+        }).encode("utf-8")
+        req = urllib.request.Request(
+            "https://leetcode.com/graphql",
+            data=payload,
+            headers={"Content-Type": "application/json", "User-Agent": "profile-stats"},
+        )
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            lc = json.load(resp).get("data", {})
+        r = (lc.get("userContestRanking") or {}).get("rating")
+        if r:
+            lc_rating = round(r)
+    except Exception:
+        pass
+    if lc_rating or cf_rating:
+        parts = []
+        if lc_rating:
+            parts.append(f"LeetCode {lc_rating}")
+        if cf_rating:
+            parts.append(f"CF {cf_rating}")
+        if parts:
+            sub = " · ".join(parts)
+    return total_solved, sub
+
+
 def build_cards(cfg, repos):
     counts = Counter(repos)
     for extra in cfg.get("manual_extra_merged", []):
@@ -70,11 +122,12 @@ def build_cards(cfg, repos):
     if len(top) > 3:
         sub += f" · +{len(top) - 3}"
 
+    solved_val, solved_sub = fetch_cp_stats(cfg)
     return [
         (str(sum(counts.values())), "Merged PRs", f"across {len(counts)} repos"),
         (str(sum(eco.values())), "Cloud-Native / CNCF", sub),
         (cfg["gssoc"]["value"], "GSSoC '26", cfg["gssoc"]["sub"]),
-        (cfg["problems"]["value"], "Problems solved", cfg["problems"]["sub"]),
+        (solved_val, "Problems solved", solved_sub),
     ]
 
 
@@ -99,14 +152,60 @@ def render(cards):
     return "\n".join(parts)
 
 
+def search_prs_markdown(user, token, state, limit=8):
+    if os.environ.get("MOCK"):
+        return None
+    query = f"author:{user} type:pr is:{state} -user:{user}"
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "profile-stats"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    params = urllib.parse.urlencode({"q": query, "sort": "updated", "order": "desc", "per_page": limit})
+    req = urllib.request.Request(f"https://api.github.com/search/issues?{params}", headers=headers)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        data = json.load(resp)
+    lines = []
+    for item in data["items"]:
+        repo = item["repository_url"].split("/repos/", 1)[1]
+        num = item["number"]
+        url = item["html_url"]
+        title = item["title"].replace("\n", " ").strip()
+        lines.append(f"- **{repo}** · [#{num}]({url}): {title}")
+    return "\n".join(lines) if lines else "- None right now."
+
+
+def replace_marker_block(text, start_marker, end_marker, block):
+    if block is None or start_marker not in text or end_marker not in text:
+        return text
+    before, rest = text.split(start_marker, 1)
+    _, after = rest.split(end_marker, 1)
+    return f"{before}{start_marker}\n{block}\n{end_marker}{after}"
+
+
+def update_readme_sections(open_block, merged_block):
+    if not os.path.exists(README):
+        return
+    with open(README, encoding="utf-8") as f:
+        text = f.read()
+    updated = replace_marker_block(text, RECENT_START, RECENT_END, open_block)
+    updated = replace_marker_block(updated, MERGED_START, MERGED_END, merged_block)
+    if updated != text:
+        with open(README, "w", encoding="utf-8") as f:
+            f.write(updated)
+
+
 def main():
     with open(CONFIG, encoding="utf-8") as f:
         cfg = json.load(f)
-    repos = merged_repos(cfg["user"], os.environ.get("GITHUB_TOKEN"))
+    token = os.environ.get("GITHUB_TOKEN")
+    repos = merged_repos(cfg["user"], token)
     cards = build_cards(cfg, repos)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(render(cards) + "\n")
+    update_readme_sections(
+        search_prs_markdown(cfg["user"], token, "open", limit=8),
+        search_prs_markdown(cfg["user"], token, "merged", limit=6),
+    )
     print("wrote", OUT, [c[0] for c in cards])
 
 

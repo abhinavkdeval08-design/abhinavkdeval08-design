@@ -2,6 +2,8 @@
   "user": "abhinavkdeval08-design",
   "ecosystem_owners": [
     "kubernetes-sigs",
+    "kubernetes",
+    "cncf",
     "volcano-sh",
     "runtimeconditions",
     "meshery",

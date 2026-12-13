@@ -56,6 +56,8 @@ def short_name(repo):
         return "Meshery"
     if repo.lower() == "blowhorn-ai/blowhorn-site":
         return "blowhorn"
+    if repo.lower() == "runtimeconditions/backstage-plugin":
+        return "backstage"
     if name.lower() in ("tells", "blowhorn-tells"):
         return "tells"
     return name
@@ -146,7 +148,7 @@ def render(cards):
             f'<rect x="{cx - 18}" y="24" width="32" height="3" rx="1.5" fill="url(#accent)"/>',
             f'<text class="sans" x="{cx}" y="66" text-anchor="middle" fill="#ffffff" font-size="36" font-weight="700">{escape(num)}</text>',
             f'<text class="sans" x="{cx}" y="91" text-anchor="middle" fill="#e6edf3" font-size="13.5" font-weight="600">{escape(label)}</text>',
-            f'<text class="sans" x="{cx}" y="111" text-anchor="middle" fill="#8b949e" font-size="10">{escape(sub)}</text>',
+            f'<text class="sans" x="{cx}" y="111" text-anchor="middle" fill="#8b949e" font-size="9.5">{escape(sub)}</text>',
         ]
     parts.append("</svg>")
     return "\n".join(parts)

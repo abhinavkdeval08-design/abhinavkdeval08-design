@@ -60,7 +60,7 @@ Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **ba
 
 <div align="center">
 
-<img src="assets/stats.svg?v=4" alt="Key numbers: merged PRs, Cloud-Native / CNCF contributions, GSSoC rank and problems solved" width="100%"/>
+<img src="assets/stats.svg?v=5" alt="Key numbers: merged PRs, Cloud-Native / CNCF contributions, GSSoC rank and problems solved" width="100%"/>
 
 </div>
 
@@ -301,8 +301,8 @@ Unified cloud and local audio streaming, built with a team of three across IIIT 
 - **runtimeconditions/backstage-plugin** · [#35](https://github.com/runtimeconditions/backstage-plugin/pull/35): feat(form): add profile builder and YAML serializer
 - **cncf/gitdm** · [#1340](https://github.com/cncf/gitdm/pull/1340): Add affiliation for abhinavkdeval08-design
 - **runtimeconditions/backstage-plugin** · [#31](https://github.com/runtimeconditions/backstage-plugin/pull/31): feat(form): compose schemas and vocabulary across chained extensions
+- **Vibrodo-Music/Vibrodo** · [#9](https://github.com/Vibrodo-Music/Vibrodo/pull/9): docs(readme): improve team section
 - **runtimeconditions/backstage-plugin** · [#29](https://github.com/runtimeconditions/backstage-plugin/pull/29): feat(form): support spec.dependencies parsing and chain resolution
-- **runtimeconditions/backstage-plugin** · [#28](https://github.com/runtimeconditions/backstage-plugin/pull/28): refactor(form): replace bespoke schema types with @types/json-schema
 <!-- RECENT_MERGED:END -->
 
 ### 🌾 Backend work through GSSoC '26 (34 merged)

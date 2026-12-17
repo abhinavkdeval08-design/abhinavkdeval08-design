@@ -285,10 +285,10 @@ Unified cloud and local audio streaming, built with a team of three across IIIT 
 ### 🔍 Currently in review
 
 <!-- RECENT_PRS:START -->
+- **kubernetes-sigs/kueue** · [#20282](https://github.com/kubernetes-sigs/kueue/pull/20282): KEP-16925: Document assignment recomputation metric for preemption limits
 - **kubernetes-sigs/kueue** · [#21067](https://github.com/kubernetes-sigs/kueue/pull/21067): Add refill_stops_total metric for FairSharingRefill
 - **kubernetes-sigs/kueue** · [#20312](https://github.com/kubernetes-sigs/kueue/pull/20312): MultiKueue: requeue pending workloads for reconnected worker clusters
 - **kubernetes/kubernetes** · [#144772](https://github.com/kubernetes/kubernetes/pull/144772): scheduler: add behavioral tests for scheduling attempt and SLI metrics
-- **kubernetes-sigs/kueue** · [#20282](https://github.com/kubernetes-sigs/kueue/pull/20282): KEP-16925: Document assignment recomputation metric for preemption limits
 - **volcano-sh/volcano** · [#6442](https://github.com/volcano-sh/volcano/pull/6442): hypernode: skip completedCh wait on failed label discovery
 - **asyncapi/cli** · [#2313](https://github.com/asyncapi/cli/pull/2313): fix(diff): surface parser failures instead of empty ValidationError (fixes #2222)
 <!-- RECENT_PRS:END -->

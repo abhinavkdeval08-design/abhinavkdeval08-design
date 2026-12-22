@@ -48,7 +48,7 @@
 
 Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **backend services, Go CLI/controller tooling, and cloud-native infrastructure**, contributing across **Kubernetes (`kueue`)**, **Volcano**, **Runtime Conditions (CNCF TAG)**, **AsyncAPI**, and previously **Meshery** and **Blowhorn**. My engineering focus is scheduler &amp; concurrency safety, API resilience, security hardening, and high-signal test coverage.
 
-- ⚓ **Kubernetes &amp; Batch Scheduling:** 5 merged PRs in **[kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue)** (including core `Cache.Snapshot` refactoring and release automation), plus active controller work in **[volcano-sh/volcano](https://github.com/volcano-sh/volcano)**.
+- ⚓ **Kubernetes &amp; Batch Scheduling:** 7 merged PRs in **[kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue)** (including core `Cache.Snapshot` refactoring, `FairSharingRefill` metrics, and release automation), plus active controller work in **[volcano-sh/volcano](https://github.com/volcano-sh/volcano)**.
 - 🏛️ **Organization Member &amp; Spec Co-Author:** Official member of **[@runtimeconditions](https://github.com/runtimeconditions)**; authoring Section 8 (*AI Workload Profiles*) for the CNCF TAG Runtime Conditions specification under **[cncf/toc#2285](https://github.com/cncf/toc/issues/2285)**.
 - 🚢 **Shipped Across Cloud-Native &amp; Production Workers:** Two fixes shipped in **[Meshery v1.0.77](https://github.com/meshery/meshery/releases/tag/v1.0.77)** (10 merged PRs across the Meshery ecosystem), and **20 merged PRs** across Blowhorn's production Cloudflare Workers &amp; CI.
 - 🏆 **Ranked #137 of 47,924** in GSSoC '26 (top 0.3%).
@@ -78,11 +78,12 @@ Second-year B.Tech ECE student at **IIIT Kalyani** (Class of 2029). I build **ba
 <td valign="top">
 
 **Open-Source Contributor · Kubernetes (`kubernetes-sigs/kueue`)** &nbsp;·&nbsp; *Nov 2026 – Present*<br/>
-<sub>5 PRs merged · Scheduler Cache · Release Automation · Core Tooling</sub>
+<sub>7 PRs merged · Scheduler Metrics · Scheduler Cache · Release Automation</sub>
 
 - **Core Scheduler Cache Refactoring:** Extracted `Cache.Snapshot` snapshot-building stages into cohesive, unit-tested helpers (`snapshotClusterQueues`, `snapshotCohorts`, `snapshotWorkloads`), reducing cognitive complexity without changing scheduling semantics ([#20098](https://github.com/kubernetes-sigs/kueue/pull/20098)), cherry-picked to `release-0.20` ([#20130](https://github.com/kubernetes-sigs/kueue/pull/20130))
-- **Release Automation:** Patched `hack/cherry_pick_pull.sh` to handle inline release-note fences ([#19209](https://github.com/kubernetes-sigs/kueue/pull/19209)), backported to `release-0.19` ([#19246](https://github.com/kubernetes-sigs/kueue/pull/19246)) and `release-0.20` ([#19245](https://github.com/kubernetes-sigs/kueue/pull/19245))
-- **In Review &amp; Active:** MultiKueue reconnect dispatch with `lgtm` &amp; CI green ([#20312](https://github.com/kubernetes-sigs/kueue/pull/20312)), `kueue_refill_stops_total` metric for `FairSharingRefill` Beta ([#21067](https://github.com/kubernetes-sigs/kueue/pull/21067)), chronological ChatOps release commands ([#20146](https://github.com/kubernetes-sigs/kueue/pull/20146)), and upstream `k/k` scheduler metrics tests ([kubernetes#144772](https://github.com/kubernetes/kubernetes/pull/144772))
+- **FairSharingRefill Observability:** Added `kueue_refill_stops_total` metric with per-reason tracking and unit/metricsdoc coverage for `FairSharingRefill` Beta graduation ([#21067](https://github.com/kubernetes-sigs/kueue/pull/21067))
+- **Release Automation:** Fixed chronological ChatOps release command ordering in `release-utils.yml` ([#20146](https://github.com/kubernetes-sigs/kueue/pull/20146)) and patched `hack/cherry_pick_pull.sh` to handle inline release-note fences ([#19209](https://github.com/kubernetes-sigs/kueue/pull/19209)), backported to `release-0.19` ([#19246](https://github.com/kubernetes-sigs/kueue/pull/19246)) and `release-0.20` ([#19245](https://github.com/kubernetes-sigs/kueue/pull/19245))
+- **In Review &amp; Active:** MultiKueue reconnect dispatch with CI green ([#20312](https://github.com/kubernetes-sigs/kueue/pull/20312)), KEP-16925 preemption-limit metrics doc ([#20282](https://github.com/kubernetes-sigs/kueue/pull/20282)), and upstream `k/k` scheduler metrics tests ([kubernetes#144772](https://github.com/kubernetes/kubernetes/pull/144772))
 - **Kubectl Investigation:** Diagnosed silent key-dropping in `kubectl create secret/configmap --from-env-file` on lines exceeding 64 KiB (`bufio.NewScanner` token cap)
 
 </td>

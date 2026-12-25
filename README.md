@@ -286,6 +286,7 @@ Unified cloud and local audio streaming, built with a team of three across IIIT 
 ### 🔍 Currently in review
 
 <!-- RECENT_PRS:START -->
+- **kubernetes-sigs/kueue** · [#21648](https://github.com/kubernetes-sigs/kueue/pull/21648): Let Dependabot update the lychee version
 - **kubernetes-sigs/kueue** · [#20312](https://github.com/kubernetes-sigs/kueue/pull/20312): MultiKueue: requeue pending workloads for reconnected worker clusters
 - **runtimeconditions/backstage-plugin** · [#37](https://github.com/runtimeconditions/backstage-plugin/pull/37): feat(form): add the profile form to the entity tab
 - **kubernetes-sigs/kueue** · [#20282](https://github.com/kubernetes-sigs/kueue/pull/20282): KEP-16925: Document assignment recomputation metric for preemption limits

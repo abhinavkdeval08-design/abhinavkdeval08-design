@@ -286,8 +286,8 @@ Unified cloud and local audio streaming, built with a team of three across IIIT 
 ### 🔍 Currently in review
 
 <!-- RECENT_PRS:START -->
-- **kubernetes-sigs/kueue** · [#21648](https://github.com/kubernetes-sigs/kueue/pull/21648): Let Dependabot update the lychee version
 - **volcano-sh/volcano** · [#6442](https://github.com/volcano-sh/volcano/pull/6442): hypernode: skip completedCh wait on failed label discovery
+- **kubernetes-sigs/kueue** · [#21648](https://github.com/kubernetes-sigs/kueue/pull/21648): Let Dependabot update the lychee version
 - **kubernetes/kubernetes** · [#144772](https://github.com/kubernetes/kubernetes/pull/144772): scheduler: add behavioral tests for scheduling attempt and SLI metrics
 - **runtimeconditions/backstage-plugin** · [#37](https://github.com/runtimeconditions/backstage-plugin/pull/37): feat(form): add the profile form to the entity tab
 - **kubernetes-sigs/kueue** · [#20282](https://github.com/kubernetes-sigs/kueue/pull/20282): KEP-16925: Document assignment recomputation metric for preemption limits

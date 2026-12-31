@@ -287,7 +287,6 @@ Unified cloud and local audio streaming, built with a team of three across IIIT 
 
 <!-- RECENT_PRS:START -->
 - **volcano-sh/volcano** · [#6442](https://github.com/volcano-sh/volcano/pull/6442): hypernode: skip completedCh wait on failed label discovery
-- **kubernetes-sigs/kueue** · [#21648](https://github.com/kubernetes-sigs/kueue/pull/21648): Let Dependabot update the lychee version
 - **kubernetes/kubernetes** · [#144772](https://github.com/kubernetes/kubernetes/pull/144772): scheduler: add behavioral tests for scheduling attempt and SLI metrics
 - **runtimeconditions/backstage-plugin** · [#37](https://github.com/runtimeconditions/backstage-plugin/pull/37): feat(form): add the profile form to the entity tab
 - **kubernetes-sigs/kueue** · [#20282](https://github.com/kubernetes-sigs/kueue/pull/20282): KEP-16925: Document assignment recomputation metric for preemption limits
@@ -297,12 +296,12 @@ Unified cloud and local audio streaming, built with a team of three across IIIT 
 ### 🚀 Recent upstream merges
 
 <!-- RECENT_MERGED:START -->
+- **kubernetes-sigs/kueue** · [#21648](https://github.com/kubernetes-sigs/kueue/pull/21648): Let Dependabot update the lychee version
 - **kubernetes-sigs/kueue** · [#20312](https://github.com/kubernetes-sigs/kueue/pull/20312): MultiKueue: requeue pending workloads for reconnected worker clusters
 - **kubernetes-sigs/kueue** · [#21067](https://github.com/kubernetes-sigs/kueue/pull/21067): Add refill_stops_total metric for FairSharingRefill
 - **kubernetes-sigs/kueue** · [#20146](https://github.com/kubernetes-sigs/kueue/pull/20146): Execute release ChatOps commands in comment order
 - **runtimeconditions/backstage-plugin** · [#36](https://github.com/runtimeconditions/backstage-plugin/pull/36): feat(loader): add extension catalog loader and admin config
 - **runtimeconditions/backstage-plugin** · [#35](https://github.com/runtimeconditions/backstage-plugin/pull/35): feat(form): add profile builder and YAML serializer
-- **cncf/gitdm** · [#1340](https://github.com/cncf/gitdm/pull/1340): Add affiliation for abhinavkdeval08-design
 <!-- RECENT_MERGED:END -->
 
 ### 🌾 Backend work through GSSoC '26 (34 merged)
